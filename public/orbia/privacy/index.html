@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#102a25">
+  <meta name="description" content="Política de privacidad de ORBIA: Sort Puzzle. Información sobre cuentas, progreso del juego, anuncios, consentimiento y derechos de protección de datos.">
+  <link rel="canonical" href="https://novidea.es/orbia/privacy/">
+  <title>Política de privacidad · ORBIA: Sort Puzzle</title>
+  <style>
+    :root{color-scheme:light;--ink:#172a25;--muted:#60716a;--paper:#f7f4ec;--card:#fffdf8;--line:#e4e0d5;--green:#153b32;--green2:#245849;--gold:#bd9650;--soft:#edf2ed}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:#17624d;text-decoration-thickness:1px;text-underline-offset:3px}
+    a:hover{color:#0d3d31}
+    .hero{background:radial-gradient(circle at 85% 20%,#2c5948 0,#173b32 35%,#102a25 75%);color:#fff;padding:56px 22px 42px;border-bottom:4px solid var(--gold)}
+    .wrap{width:min(980px,100% - 36px);margin:0 auto}
+    .brand{display:flex;align-items:center;gap:12px;color:#e5c27b;font-weight:800;letter-spacing:.13em;font-size:13px;text-transform:uppercase}
+    .brand-mark{width:38px;height:38px;border:1px solid rgba(229,194,123,.7);border-radius:12px;display:grid;place-items:center;font-size:20px}
+    h1{font-size:clamp(32px,5vw,48px);line-height:1.12;letter-spacing:-.035em;margin:28px 0 12px}
+    .lede{max-width:740px;color:#d8e5de;font-size:18px;margin:0}
+    .meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;color:#d4dfd8;font-size:14px}
+    .meta span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 11px}
+    main{padding:28px 0 64px}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 20px}
+    .toolbar p{margin:0;color:var(--muted);font-size:14px}
+    .languages{display:flex;gap:7px;flex-wrap:wrap}
+    .languages button{border:1px solid #c9d1c9;background:#fffdf8;color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;font-weight:650;cursor:pointer}
+    .languages button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+    .notice{background:#edf2ed;border:1px solid #d5e0d6;border-left:4px solid var(--gold);padding:16px 18px;border-radius:12px;margin:0 0 18px}
+    .notice p{margin:0}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:25px clamp(18px,4vw,32px);margin:14px 0;box-shadow:0 5px 18px rgba(27,48,39,.035)}
+    h2{font-size:21px;line-height:1.3;margin:0 0 12px;color:var(--green)}
+    h3{font-size:16px;margin:18px 0 5px}
+    p{margin:8px 0 12px}
+    ul{padding-left:22px;margin:8px 0 12px}
+    li{padding-left:4px;margin:5px 0}
+    .controller{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .detail{background:#f8f7f1;border:1px solid var(--line);border-radius:12px;padding:14px}
+    .detail small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+    .detail strong{display:block;margin-top:4px}
+    .table-wrap{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:14px}
+    th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}
+    th{color:var(--green);background:#f4f4ed}
+    .links{display:flex;flex-wrap:wrap;gap:8px 18px}
+    .links a{font-size:14px}
+    .small{font-size:14px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px}
+    footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    [hidden]{display:none!important}
+    @media(max-width:620px){.hero{padding-top:38px}.controller{grid-template-columns:1fr}.card{padding:20px 17px}th,td{min-width:145px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span><span>NOVIDEA · ORBIA</span></div>
+      <h1 id="page-title">Política de privacidad</h1>
+      <p class="lede" id="page-lede">Cómo ORBIA: Sort Puzzle trata los datos de cuenta, el progreso del juego y la información necesaria para mostrar anuncios y gestionar recompensas.</p>
+      <div class="meta"><span>ORBIA: Sort Puzzle</span><span id="updated-label">Actualizada: 4 de diciembre de 2026</span><span>14+</span></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <p id="language-label">Selecciona el idioma de lectura.</p>
+      <nav class="languages" aria-label="Idioma / Language / Idioma">
+        <button type="button" data-lang="es" aria-pressed="true">Español</button>
+        <button type="button" data-lang="pt" aria-pressed="false">Português</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </nav>
+    </div>
+
+    <section id="policy-es" lang="es">
+      <div class="notice"><p><strong>Resumen:</strong> ORBIA utiliza una cuenta para guardar tu perfil y tu progreso. El juego también utiliza Google AdMob y su herramienta UMP para anuncios y consentimiento. No vendemos tus datos personales. El juego está destinado a personas de 14 años o más.</p></div>
+
+      <article class="card">
+        <h2>1. Quién es responsable del tratamiento</h2>
+        <div class="controller">
+          <div class="detail"><small>Responsable</small><strong>Tiago Gomes</strong><span>Persona física que opera ORBIA: Sort Puzzle bajo la marca NOVIDEA.</span></div>
+          <div class="detail"><small>Contacto de privacidad</small><strong><a href="mailto:hola@novidea.es">hola@novidea.es</a></strong><span>Para ejercer derechos o formular consultas.</span></div>
+          <div class="detail"><small>Localidad de contacto</small><strong>46730 Gandia, Valencia, España</strong><span>No se publica una dirección residencial completa.</span></div>
+          <div class="detail"><small>Delegado de protección de datos</small><strong>No designado</strong><span>Las consultas se dirigen directamente al responsable.</span></div>
+        </div>
+        <p>Esta política se aplica a la aplicación móvil ORBIA: Sort Puzzle y a los servicios en línea que permiten iniciar sesión, guardar el progreso y gestionar las recompensas. No sustituye a los avisos específicos que puedan mostrar Google u otros proveedores.</p>
+      </article>
+
+      <article class="card">
+        <h2>2. Qué datos tratamos</h2>
+        <ul>
+          <li><strong>Cuenta y acceso:</strong> dirección de correo electrónico, identificador interno de usuario, proveedor de inicio de sesión (Google o correo electrónico) y los datos básicos de cuenta que el proveedor transmite para autenticarte.</li>
+          <li><strong>Perfil y juego:</strong> nickname, nombre del Pet, niveles completados, estrellas, estadísticas, progreso y estado del Pet, preferencias de juego, inventario, monedas, gemas y movimientos de la cartera.</li>
+          <li><strong>Seguridad y recompensas:</strong> identificadores de sesión, registros técnicos, fechas y horas, códigos de transacción publicitaria y valores seudónimos utilizados para comprobar que una recompensa de anuncio es auténtica y no se canjea más de una vez.</li>
+          <li><strong>Datos del dispositivo y publicidad:</strong> el SDK de Google Mobile Ads puede recopilar automáticamente la dirección IP, identificadores publicitarios o del dispositivo/cuenta, interacciones con la aplicación (por ejemplo, aperturas, toques y visualizaciones de vídeo) e información de diagnóstico y rendimiento. Google puede estimar una ubicación general a partir de la IP.</li>
+          <li><strong>Comunicaciones:</strong> el correo y el contenido de los mensajes que nos envíes al solicitar asistencia o ejercer tus derechos.</li>
+        </ul>
+        <p>ORBIA no solicita permiso de GPS ni necesita tu ubicación precisa para funcionar. No introduzcas datos sensibles (por ejemplo, información sanitaria, opiniones políticas o creencias) en tu nickname ni en mensajes de soporte.</p>
+      </article>
+
+      <article class="card">
+        <h2>3. Para qué usamos los datos y cuál es la base jurídica</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Finalidad</th><th>Base jurídica</th></tr></thead>
+          <tbody>
+            <tr><td>Crear y administrar tu cuenta, autenticarte y permitir el acceso al juego.</td><td>Necesidad para prestar el servicio solicitado o ejecutar la relación contigo (art. 6.1.b RGPD).</td></tr>
+            <tr><td>Guardar y sincronizar el perfil, el Pet, el progreso, las estadísticas, las preferencias y la cartera virtual.</td><td>Ejecución del servicio solicitado (art. 6.1.b RGPD).</td></tr>
+            <tr><td>Proteger la cuenta y la economía del juego, detectar fraude o abuso, resolver errores y verificar recompensas de anuncios mediante la firma SSV de Google.</td><td>Interés legítimo en mantener la seguridad, integridad y funcionamiento del juego (art. 6.1.f RGPD) y, cuando corresponda, ejecución del servicio.</td></tr>
+            <tr><td>Solicitar y registrar tus opciones de privacidad y mostrar anuncios, medir su rendimiento y prevenir tráfico no válido.</td><td>Consentimiento cuando lo exige la normativa para el uso de datos o identificadores publicitarios; otras operaciones se realizan según la base jurídica aplicable y las opciones de consentimiento recogidas por Google UMP.</td></tr>
+            <tr><td>Enviar correos esenciales de confirmación de cuenta y recuperación de acceso.</td><td>Prestación y seguridad del servicio solicitado (art. 6.1.b y, cuando proceda, art. 6.1.f RGPD).</td></tr>
+            <tr><td>Atender solicitudes y cumplir obligaciones legales.</td><td>Interés legítimo en responder y obligación legal cuando corresponda (art. 6.1.c y 6.1.f RGPD).</td></tr>
+          </tbody>
+        </table></div>
+        <p>Cuando el tratamiento se base en tu consentimiento, puedes retirarlo en cualquier momento. La retirada no afecta a la licitud del tratamiento realizado antes de retirarlo.</p>
+      </article>
+
+      <article class="card">
+        <h2>4. Proveedores y destinatarios</h2>
+        <ul>
+          <li><strong>Supabase:</strong> autenticación, base de datos, almacenamiento del estado del juego y funciones de servidor. Trata esos datos como proveedor encargado siguiendo las instrucciones del responsable.</li>
+          <li><strong>Google:</strong> inicio de sesión con Google; Google Mobile Ads (AdMob) para publicidad y Google User Messaging Platform (UMP) para recoger y gestionar las opciones de consentimiento. Google puede tratar determinados datos para sus propios fines conforme a sus políticas.</li>
+          <li><strong>Resend:</strong> transporte de correos de servicio enviados a través del SMTP configurado para la autenticación (por ejemplo, confirmación y recuperación de cuenta).</li>
+          <li><strong>Cloudflare:</strong> alojamiento y entrega de la página web de esta política y servicios técnicos de la web NOVIDEA; puede tratar datos técnicos de las solicitudes para prestar y proteger el sitio.</li>
+          <li><strong>Autoridades:</strong> podremos comunicar información cuando una norma, una resolución o una solicitud legal válida nos obligue a hacerlo.</li>
+        </ul>
+        <p>No vendemos tus datos personales. Los proveedores reciben únicamente los datos necesarios para prestar sus servicios, según sus funciones y condiciones.</p>
+        <div class="links">
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacidad de Google</a>
+          <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">Datos tratados por Google Mobile Ads</a>
+          <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Privacidad de Supabase</a>
+          <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Privacidad de Resend</a>
+          <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Privacidad de Cloudflare</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>5. Anuncios y consentimiento</h2>
+        <p>ORBIA integra Google AdMob y Google UMP. En las regiones donde se requiere, UMP solicita y registra tus opciones antes de permitir solicitudes de anuncios. La personalización de anuncios y otros usos que requieran consentimiento se sujetan a la elección que realices y a la configuración aplicable de Google.</p>
+        <p>Google puede tratar identificadores del dispositivo, IP, interacciones con anuncios y datos de diagnóstico para servir y medir anuncios, limitar su frecuencia y prevenir fraude o tráfico no válido. Consulta también la <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">información de Google sobre publicidad</a>.</p>
+        <p>Las recompensas de anuncios se validan en el servidor mediante una notificación firmada (SSV) de Google. El identificador seudónimo de una sesión y el identificador de transacción se utilizan para comprobar el evento y evitar duplicados. El saldo del juego solo se actualiza después de una validación correcta.</p>
+      </article>
+
+      <article class="card">
+        <h2>6. Transferencias internacionales</h2>
+        <p>Los proveedores indicados pueden tratar datos en el Espacio Económico Europeo y en otros países, incluido Estados Unidos. Cuando una transferencia está sujeta al RGPD y el país de destino no cuenta con una decisión de adecuación aplicable, se utilizan las garantías exigidas por la normativa, como las cláusulas contractuales tipo u otros mecanismos válidos, según el contrato y el proveedor correspondiente.</p>
+        <p>Resend indica que almacena datos de su servicio en Estados Unidos y que utiliza mecanismos contractuales para las transferencias internacionales. Supabase, Google y Cloudflare publican información sobre sus acuerdos y garantías de protección de datos en los enlaces anteriores.</p>
+      </article>
+
+      <article class="card">
+        <h2>7. Conservación y eliminación</h2>
+        <p>Conservamos los datos de cuenta y el progreso mientras la cuenta permanezca activa y sean necesarios para prestar el juego. Si solicitas la eliminación de tu cuenta, eliminaremos o anonimizaremos los datos asociados que ya no debamos conservar. Para verificar la solicitud, podemos pedir información razonable que confirme que eres el titular de la cuenta.</p>
+        <p>Podremos conservar registros limitados durante el tiempo necesario para cumplir obligaciones legales, resolver reclamaciones, proteger la seguridad o investigar fraude. Las copias de seguridad y los registros técnicos de los proveedores se eliminan de acuerdo con sus ciclos y condiciones de conservación. Google determina los periodos de conservación de los datos que trata bajo sus propios servicios.</p>
+        <p>Para solicitar la eliminación de tu cuenta ORBIA y sus datos asociados, escribe a <a href="mailto:hola@novidea.es?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20ORBIA">hola@novidea.es</a> con el asunto «Eliminación de datos ORBIA» e indica el correo de la cuenta que deseas eliminar.</p>
+      </article>
+
+      <article class="card">
+        <h2>8. Tus derechos</h2>
+        <p>De acuerdo con el RGPD, puedes solicitar el acceso a tus datos, su rectificación o supresión, la limitación del tratamiento, la portabilidad cuando proceda y oponerte a tratamientos basados en intereses legítimos. También puedes retirar el consentimiento cuando esa sea la base jurídica.</p>
+        <p>Para ejercer estos derechos, escribe a <a href="mailto:hola@novidea.es">hola@novidea.es</a>. Podemos pedirte que verifiques tu identidad para evitar entregar o eliminar datos de otra persona. También tienes derecho a presentar una reclamación ante la <a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer">Agencia Española de Protección de Datos (AEPD)</a>.</p>
+      </article>
+
+      <article class="card">
+        <h2>9. Seguridad</h2>
+        <p>Aplicamos medidas técnicas y organizativas razonables para proteger las cuentas y los datos del juego. Entre ellas se incluyen autenticación, controles de acceso, políticas de seguridad a nivel de fila en la base de datos y operaciones sensibles realizadas en el servidor. Ningún sistema conectado a Internet puede garantizar seguridad absoluta.</p>
+      </article>
+
+      <article class="card">
+        <h2>10. Edad mínima</h2>
+        <p>ORBIA está destinado a personas de <strong>14 años o más</strong> y no está dirigido a menores de 14 años. No crees una cuenta ni utilices el juego si tienes menos de 14 años. Si descubrimos que una persona menor de esa edad ha creado una cuenta sin la autorización que exige la ley, podremos restringir el acceso y eliminar los datos correspondientes. Si eres padre, madre o tutor y crees que un menor de 14 años nos ha facilitado datos, contacta con <a href="mailto:hola@novidea.es">hola@novidea.es</a>.</p>
+        <p>Esta edad mínima tiene en cuenta el artículo 7 de la Ley Orgánica 3/2018 en relación con el consentimiento para el tratamiento de datos personales en España.</p>
+      </article>
+
+      <article class="card">
+        <h2>11. Datos de esta página web</h2>
+        <p>Esta página de política es una página estática y no incorpora herramientas propias de analítica ni cookies publicitarias. El proveedor de alojamiento (Cloudflare) puede procesar datos técnicos de las solicitudes —como IP, fecha, navegador y datos de seguridad— para entregar y proteger la página, conforme a su política y condiciones.</p>
+      </article>
+
+      <article class="card">
+        <h2>12. Cambios en esta política</h2>
+        <p>Podemos actualizar esta política si cambian el juego, los proveedores o las obligaciones legales. Publicaremos la versión vigente en esta dirección e indicaremos la fecha de la última actualización.</p>
+        <p><strong>Última actualización:</strong> 4 de diciembre de 2026.</p>
+      </article>
+    </section>
+
+    <section id="policy-pt" lang="pt" hidden>
+      <div class="notice"><p><strong>Resumo:</strong> ORBIA utiliza uma conta para guardar seu perfil e progresso. O jogo também utiliza Google AdMob e a ferramenta UMP para anúncios e consentimento. Não vendemos seus dados pessoais. O jogo é destinado a pessoas com 14 anos ou mais.</p></div>
+      <article class="card">
+        <h2>1. Quem é o responsável pelo tratamento</h2>
+        <div class="controller">
+          <div class="detail"><small>Responsável</small><strong>Tiago Gomes</strong><span>Pessoa física que opera ORBIA: Sort Puzzle sob a marca NOVIDEA.</span></div>
+          <div class="detail"><small>Contato de privacidade</small><strong><a href="mailto:hola@novidea.es">hola@novidea.es</a></strong><span>Para exercer direitos ou enviar dúvidas.</span></div>
+          <div class="detail"><small>Localidade de contato</small><strong>46730 Gandia, Valencia, Espanha</strong><span>Um endereço residencial completo não é publicado.</span></div>
+          <div class="detail"><small>Encarregado de proteção de dados</small><strong>Não designado</strong><span>As solicitações são direcionadas diretamente ao responsável.</span></div>
+        </div>
+        <p>Esta política aplica-se ao aplicativo móvel ORBIA: Sort Puzzle e aos serviços online que permitem entrar na conta, salvar o progresso e administrar recompensas. Ela não substitui avisos específicos que possam ser apresentados pelo Google ou por outros fornecedores.</p>
+      </article>
+      <article class="card">
+        <h2>2. Quais dados tratamos</h2>
+        <ul>
+          <li><strong>Conta e acesso:</strong> endereço de e-mail, identificador interno do usuário, provedor de login (Google ou e-mail) e dados básicos de conta transmitidos pelo provedor para autenticação.</li>
+          <li><strong>Perfil e jogo:</strong> nickname, nome do Pet, fases concluídas, estrelas, estatísticas, progresso e estado do Pet, preferências do jogo, inventário, moedas, gemas e movimentos da carteira.</li>
+          <li><strong>Segurança e recompensas:</strong> identificadores de sessão, registros técnicos, datas e horários, códigos de transação publicitária e valores pseudonimizados usados para verificar a autenticidade de uma recompensa e impedir resgates duplicados.</li>
+          <li><strong>Dados do dispositivo e publicidade:</strong> o SDK Google Mobile Ads pode coletar automaticamente endereço IP, identificadores publicitários ou do dispositivo/conta, interações com o aplicativo (por exemplo, aberturas, toques e visualizações de vídeo) e informações de diagnóstico e desempenho. O Google pode estimar uma localização geral a partir do IP.</li>
+          <li><strong>Comunicações:</strong> endereço de e-mail e conteúdo das mensagens que você enviar ao solicitar suporte ou exercer seus direitos.</li>
+        </ul>
+        <p>ORBIA não solicita permissão de GPS e não precisa da sua localização precisa para funcionar. Não inclua dados sensíveis (por exemplo, informações de saúde, opiniões políticas ou crenças) no nickname ou nas mensagens de suporte.</p>
+      </article>
+      <article class="card">
+        <h2>3. Finalidades e bases legais</h2>
+        <div class="table-wrap"><table><thead><tr><th>Finalidade</th><th>Base legal</th></tr></thead><tbody>
+          <tr><td>Criar e administrar sua conta, autenticar você e permitir acesso ao jogo.</td><td>Necessidade para prestar o serviço solicitado ou executar a relação com você (art. 6.º, n.º 1, alínea b, RGPD).</td></tr>
+          <tr><td>Salvar e sincronizar perfil, Pet, progresso, estatísticas, preferências e carteira virtual.</td><td>Execução do serviço solicitado (art. 6.º, n.º 1, alínea b, RGPD).</td></tr>
+          <tr><td>Proteger a conta e a economia do jogo, detectar fraude ou abuso, corrigir erros e verificar recompensas por meio da assinatura SSV do Google.</td><td>Interesse legítimo em manter segurança, integridade e funcionamento do jogo (art. 6.º, n.º 1, alínea f, RGPD) e, quando aplicável, execução do serviço.</td></tr>
+          <tr><td>Solicitar e registrar suas opções de privacidade e exibir anúncios, medir desempenho e prevenir tráfego inválido.</td><td>Consentimento quando exigido pela lei para uso de dados ou identificadores publicitários; outras operações seguem a base legal aplicável e as escolhas registradas pelo Google UMP.</td></tr>
+          <tr><td>Enviar e-mails essenciais de confirmação de conta e recuperação de acesso.</td><td>Prestação e segurança do serviço solicitado (art. 6.º, n.º 1, alíneas b e, quando aplicável, f, RGPD).</td></tr>
+          <tr><td>Responder a solicitações e cumprir obrigações legais.</td><td>Interesse legítimo em responder e obrigação legal, quando aplicável (art. 6.º, n.º 1, alíneas c e f, RGPD).</td></tr>
+        </tbody></table></div>
+        <p>Quando o tratamento se basear no consentimento, você poderá retirá-lo a qualquer momento. A retirada não afeta a legalidade do tratamento realizado antes dela.</p>
+      </article>
+      <article class="card">
+        <h2>4. Fornecedores e destinatários</h2>
+        <ul>
+          <li><strong>Supabase:</strong> autenticação, banco de dados, armazenamento do estado do jogo e funções de servidor. Trata esses dados como fornecedor operador, seguindo as instruções do responsável.</li>
+          <li><strong>Google:</strong> login com Google; Google Mobile Ads (AdMob) para publicidade e Google User Messaging Platform (UMP) para coletar e administrar escolhas de consentimento. O Google pode tratar certos dados para suas próprias finalidades conforme suas políticas.</li>
+          <li><strong>Resend:</strong> envio de e-mails de serviço por meio do SMTP configurado para autenticação (por exemplo, confirmação e recuperação de conta).</li>
+          <li><strong>Cloudflare:</strong> hospedagem e entrega desta página de política e serviços técnicos do site NOVIDEA; pode tratar dados técnicos de solicitações para fornecer e proteger o site.</li>
+          <li><strong>Autoridades:</strong> poderemos compartilhar informações quando uma lei, decisão ou solicitação legal válida exigir.</li>
+        </ul>
+        <p>Não vendemos seus dados pessoais. Os fornecedores recebem apenas os dados necessários para prestar seus serviços, conforme suas funções e condições.</p>
+        <div class="links">
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacidade do Google</a>
+          <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">Dados tratados pelo Google Mobile Ads</a>
+          <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Privacidade do Supabase</a>
+          <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Privacidade do Resend</a>
+          <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Privacidade da Cloudflare</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2>5. Anúncios e consentimento</h2>
+        <p>ORBIA integra Google AdMob e Google UMP. Nas regiões em que isso é exigido, o UMP solicita e registra suas escolhas antes de permitir solicitações de anúncios. A personalização de anúncios e outros usos que exigem consentimento ficam sujeitos à sua escolha e às configurações aplicáveis do Google.</p>
+        <p>O Google pode tratar identificadores do dispositivo, IP, interações com anúncios e dados de diagnóstico para exibir e medir anúncios, limitar sua frequência e prevenir fraude ou tráfego inválido. Consulte também as <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">informações do Google sobre publicidade</a>.</p>
+        <p>As recompensas de anúncios são validadas no servidor por meio de uma notificação assinada (SSV) do Google. O identificador pseudônimo de uma sessão e o identificador da transação são usados para verificar o evento e evitar duplicidade. O saldo do jogo só é atualizado após uma validação correta.</p>
+      </article>
+      <article class="card">
+        <h2>6. Transferências internacionais</h2>
+        <p>Os fornecedores indicados podem tratar dados no Espaço Econômico Europeu e em outros países, incluindo os Estados Unidos. Quando uma transferência está sujeita ao RGPD e o país de destino não possui uma decisão de adequação aplicável, são utilizadas as garantias exigidas pela lei, como cláusulas contratuais padrão ou outro mecanismo válido, conforme o contrato e o fornecedor.</p>
+        <p>O Resend informa que armazena dados do serviço nos Estados Unidos e utiliza mecanismos contratuais para transferências internacionais. Supabase, Google e Cloudflare publicam informações sobre seus acordos e garantias de proteção de dados nos links acima.</p>
+      </article>
+      <article class="card">
+        <h2>7. Retenção e exclusão</h2>
+        <p>Conservamos os dados da conta e o progresso enquanto a conta estiver ativa e forem necessários para prestar o jogo. Se você solicitar a exclusão da conta, excluiremos ou anonimizaremos os dados associados que não precisarmos mais conservar. Para verificar o pedido, poderemos solicitar informações razoáveis para confirmar que você é titular da conta.</p>
+        <p>Poderemos conservar registros limitados pelo tempo necessário para cumprir obrigações legais, resolver reclamações, proteger a segurança ou investigar fraude. Cópias de segurança e registros técnicos dos fornecedores são excluídos de acordo com seus ciclos e condições de retenção. O Google determina os períodos de retenção dos dados tratados em seus próprios serviços.</p>
+        <p>Para solicitar a exclusão da conta ORBIA e dos dados associados, escreva para <a href="mailto:hola@novidea.es?subject=Solicita%C3%A7%C3%A3o%20de%20exclus%C3%A3o%20de%20dados%20ORBIA">hola@novidea.es</a> com o assunto “Exclusão de dados ORBIA” e informe o e-mail da conta que deseja excluir.</p>
+      </article>
+      <article class="card">
+        <h2>8. Seus direitos</h2>
+        <p>De acordo com o RGPD, você pode solicitar acesso aos seus dados, correção ou exclusão, limitação do tratamento, portabilidade quando aplicável e opor-se a tratamentos baseados em interesses legítimos. Também pode retirar seu consentimento quando essa for a base legal.</p>
+        <p>Para exercer esses direitos, escreva para <a href="mailto:hola@novidea.es">hola@novidea.es</a>. Poderemos pedir que você verifique sua identidade para evitar entregar ou excluir dados de outra pessoa. Você também tem o direito de apresentar reclamação à <a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer">Agencia Española de Protección de Datos (AEPD)</a>.</p>
+      </article>
+      <article class="card">
+        <h2>9. Segurança</h2>
+        <p>Adotamos medidas técnicas e organizacionais razoáveis para proteger contas e dados do jogo. Entre elas estão autenticação, controles de acesso, políticas de segurança em nível de linha no banco de dados e operações sensíveis realizadas no servidor. Nenhum sistema conectado à Internet pode garantir segurança absoluta.</p>
+      </article>
+      <article class="card">
+        <h2>10. Idade mínima</h2>
+        <p>ORBIA é destinado a pessoas com <strong>14 anos ou mais</strong> e não é direcionado a menores de 14 anos. Não crie uma conta nem utilize o jogo se tiver menos de 14 anos. Se descobrirmos que uma pessoa abaixo dessa idade criou uma conta sem a autorização exigida por lei, poderemos restringir o acesso e excluir os dados correspondentes. Se você é pai, mãe ou tutor e acredita que uma criança menor de 14 anos nos forneceu dados, entre em contato por <a href="mailto:hola@novidea.es">hola@novidea.es</a>.</p>
+        <p>Essa idade mínima considera o artigo 7 da Lei Orgânica espanhola 3/2018 em relação ao consentimento para o tratamento de dados pessoais na Espanha.</p>
+      </article>
+      <article class="card">
+        <h2>11. Dados desta página</h2>
+        <p>Esta página de política é estática e não incorpora ferramentas próprias de análise nem cookies publicitários. O provedor de hospedagem (Cloudflare) pode tratar dados técnicos das solicitações — como IP, data, navegador e dados de segurança — para entregar e proteger a página, conforme sua política e condições.</p>
+      </article>
+      <article class="card">
+        <h2>12. Alterações nesta política</h2>
+        <p>Podemos atualizar esta política se o jogo, os fornecedores ou as obrigações legais mudarem. Publicaremos a versão vigente neste endereço e indicaremos a data da última atualização.</p>
+        <p><strong>Última atualização:</strong> 4 de dezembro de 2026.</p>
+      </article>
+    </section>
+
+    <section id="policy-en" lang="en" hidden>
+      <div class="notice"><p><strong>Summary:</strong> ORBIA uses an account to save your profile and game progress. The game also uses Google AdMob and its UMP tool for ads and consent. We do not sell your personal data. The game is intended for people aged 14 or over.</p></div>
+      <article class="card">
+        <h2>1. Who is the data controller</h2>
+        <div class="controller">
+          <div class="detail"><small>Controller</small><strong>Tiago Gomes</strong><span>Individual operating ORBIA: Sort Puzzle under the NOVIDEA brand.</span></div>
+          <div class="detail"><small>Privacy contact</small><strong><a href="mailto:hola@novidea.es">hola@novidea.es</a></strong><span>For rights requests and privacy questions.</span></div>
+          <div class="detail"><small>Contact locality</small><strong>46730 Gandia, Valencia, Spain</strong><span>A full residential address is not published.</span></div>
+          <div class="detail"><small>Data Protection Officer</small><strong>Not appointed</strong><span>Requests are handled directly by the controller.</span></div>
+        </div>
+        <p>This policy applies to the ORBIA: Sort Puzzle mobile application and the online services used to sign in, save progress and manage rewards. It does not replace specific notices that Google or other providers may show you.</p>
+      </article>
+      <article class="card">
+        <h2>2. What data we process</h2>
+        <ul>
+          <li><strong>Account and sign-in:</strong> email address, internal user identifier, sign-in provider (Google or email) and basic account information transmitted by the provider for authentication.</li>
+          <li><strong>Profile and gameplay:</strong> nickname, Pet name, completed levels, stars, statistics, progress and Pet state, game preferences, inventory, coins, gems and wallet movements.</li>
+          <li><strong>Security and rewards:</strong> session identifiers, technical logs, dates and times, advertising transaction codes and pseudonymous values used to check that an ad reward is genuine and has not been redeemed more than once.</li>
+          <li><strong>Device and advertising data:</strong> the Google Mobile Ads SDK may automatically collect IP address, advertising or device/account identifiers, app interactions (such as launches, taps and video views), and diagnostic and performance information. Google may estimate general location from the IP address.</li>
+          <li><strong>Communications:</strong> your email address and the contents of messages you send when requesting support or exercising your rights.</li>
+        </ul>
+        <p>ORBIA does not request GPS permission and does not need your precise location to work. Do not include sensitive information (such as health information, political opinions or beliefs) in your nickname or support messages.</p>
+      </article>
+      <article class="card">
+        <h2>3. Purposes and legal bases</h2>
+        <div class="table-wrap"><table><thead><tr><th>Purpose</th><th>Legal basis</th></tr></thead><tbody>
+          <tr><td>Create and manage your account, authenticate you and provide access to the game.</td><td>Necessary to provide the service you request or perform our relationship with you (GDPR Article 6(1)(b)).</td></tr>
+          <tr><td>Save and synchronise your profile, Pet, progress, statistics, preferences and virtual wallet.</td><td>Performance of the requested service (GDPR Article 6(1)(b)).</td></tr>
+          <tr><td>Protect accounts and the game economy, detect fraud or abuse, troubleshoot errors and verify ad rewards using Google's SSV signature.</td><td>Legitimate interests in maintaining the security, integrity and operation of the game (GDPR Article 6(1)(f)) and, where applicable, performance of the service.</td></tr>
+          <tr><td>Request and record your privacy choices and show ads, measure ad performance and prevent invalid traffic.</td><td>Consent where required by law for the use of data or advertising identifiers; other operations use the applicable legal basis and the choices recorded through Google UMP.</td></tr>
+          <tr><td>Send essential account confirmation and account recovery emails.</td><td>Providing and securing the service you request (GDPR Article 6(1)(b) and, where relevant, Article 6(1)(f)).</td></tr>
+          <tr><td>Respond to requests and comply with legal obligations.</td><td>Legitimate interests in responding and legal obligation where applicable (GDPR Article 6(1)(c) and 6(1)(f)).</td></tr>
+        </tbody></table></div>
+        <p>Where processing is based on consent, you can withdraw it at any time. Withdrawal does not affect the lawfulness of processing carried out before withdrawal.</p>
+      </article>
+      <article class="card">
+        <h2>4. Providers and recipients</h2>
+        <ul>
+          <li><strong>Supabase:</strong> authentication, database, storage of game state and server functions. It processes this data as a service provider on the controller's instructions.</li>
+          <li><strong>Google:</strong> Google sign-in; Google Mobile Ads (AdMob) for advertising and Google User Messaging Platform (UMP) to collect and manage consent choices. Google may process certain data for its own purposes under its policies.</li>
+          <li><strong>Resend:</strong> delivery of service emails through the SMTP service configured for authentication (for example, account confirmation and recovery).</li>
+          <li><strong>Cloudflare:</strong> hosting and delivery of this policy page and technical services for the NOVIDEA website; it may process technical request data to deliver and protect the website.</li>
+          <li><strong>Authorities:</strong> we may disclose information where required by law, a decision or a valid legal request.</li>
+        </ul>
+        <p>We do not sell your personal data. Providers receive only the information necessary to perform their services, according to their roles and terms.</p>
+        <div class="links">
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">Google Mobile Ads data disclosure</a>
+          <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a>
+          <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Resend Privacy Policy</a>
+          <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2>5. Advertising and consent</h2>
+        <p>ORBIA integrates Google AdMob and Google UMP. In regions where this is required, UMP requests and records your choices before allowing ad requests. Ad personalisation and other uses that require consent are subject to your choice and Google's applicable settings.</p>
+        <p>Google may process device identifiers, IP address, ad interactions and diagnostic data to serve and measure ads, limit ad frequency and prevent fraud or invalid traffic. Also see <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's information about advertising</a>.</p>
+        <p>Ad rewards are validated on the server through a Google-signed server-side verification (SSV) notification. A pseudonymous session value and transaction identifier are used to verify the event and prevent duplicate redemptions. The game balance is updated only after successful validation.</p>
+      </article>
+      <article class="card">
+        <h2>6. International transfers</h2>
+        <p>The providers listed above may process data in the European Economic Area and in other countries, including the United States. Where a transfer is subject to the GDPR and the destination country does not have an applicable adequacy decision, the safeguards required by law are used, such as Standard Contractual Clauses or another valid transfer mechanism, as applicable to the provider and contract.</p>
+        <p>Resend states that it stores service data in the United States and uses contractual safeguards for international transfers. Supabase, Google and Cloudflare publish information about their data protection agreements and safeguards through the links above.</p>
+      </article>
+      <article class="card">
+        <h2>7. Retention and deletion</h2>
+        <p>We keep account data and game progress while your account remains active and the data is needed to provide the game. If you request account deletion, we will delete or anonymise associated data that we no longer need to retain. To verify the request, we may ask for reasonable information confirming that you own the account.</p>
+        <p>We may retain limited records for as long as needed to comply with legal obligations, resolve claims, protect security or investigate fraud. Backups and providers' technical logs are deleted under their retention cycles and terms. Google determines the retention periods for data processed through its own services.</p>
+        <p>To request deletion of your ORBIA account and associated data, email <a href="mailto:hola@novidea.es?subject=ORBIA%20data%20deletion%20request">hola@novidea.es</a> with the subject “ORBIA data deletion” and identify the email address of the account you want deleted.</p>
+      </article>
+      <article class="card">
+        <h2>8. Your rights</h2>
+        <p>Under the GDPR, you may request access to your data, correction or deletion, restriction of processing, portability where applicable, and object to processing based on legitimate interests. You may also withdraw consent where consent is the legal basis.</p>
+        <p>To exercise these rights, email <a href="mailto:hola@novidea.es">hola@novidea.es</a>. We may ask you to verify your identity to prevent us from disclosing or deleting another person's data. You also have the right to lodge a complaint with the <a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer">Spanish Data Protection Agency (AEPD)</a>.</p>
+      </article>
+      <article class="card">
+        <h2>9. Security</h2>
+        <p>We apply reasonable technical and organisational measures to protect accounts and game data. These include authentication, access controls, database row-level security policies and sensitive operations carried out on the server. No system connected to the Internet can guarantee absolute security.</p>
+      </article>
+      <article class="card">
+        <h2>10. Minimum age</h2>
+        <p>ORBIA is intended for people aged <strong>14 or over</strong> and is not directed to children under 14. Do not create an account or use the game if you are under 14. If we discover that a person under this age has created an account without authorisation required by law, we may restrict access and delete the relevant data. If you are a parent or guardian and believe that a child under 14 has provided us with data, contact <a href="mailto:hola@novidea.es">hola@novidea.es</a>.</p>
+        <p>This minimum age takes account of Article 7 of Spain's Organic Law 3/2018 concerning consent to the processing of personal data in Spain.</p>
+      </article>
+      <article class="card">
+        <h2>11. Data relating to this webpage</h2>
+        <p>This privacy page is a static page and does not include our own analytics tools or advertising cookies. The hosting provider (Cloudflare) may process technical request data — such as IP address, date, browser and security data — to deliver and protect the page, under its policy and terms.</p>
+      </article>
+      <article class="card">
+        <h2>12. Changes to this policy</h2>
+        <p>We may update this policy if the game, providers or legal requirements change. The current version will be published at this address with its latest update date.</p>
+        <p><strong>Last updated:</strong> 4 December 2026.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap"><span>© 2026 NOVIDEA · ORBIA: Sort Puzzle</span><span><a href="https://novidea.es/">NOVIDEA</a> · <a href="mailto:hola@novidea.es">hola@novidea.es</a></span></div>
+  </footer>
+
+  <script>
+    (() => {
+      const buttons = [...document.querySelectorAll("[data-lang]")];
+      const sections = {
+        es: document.getElementById("policy-es"),
+        pt: document.getElementById("policy-pt"),
+        en: document.getElementById("policy-en")
+      };
+      const labels = {
+        es: { title: "Política de privacidad", lede: "Cómo ORBIA: Sort Puzzle trata los datos de cuenta, el progreso del juego y la información necesaria para mostrar anuncios y gestionar recompensas.", updated: "Actualizada: 4 de diciembre de 2026", language: "Selecciona el idioma de lectura." },
+        pt: { title: "Política de privacidade", lede: "Como ORBIA: Sort Puzzle trata dados da conta, progresso do jogo e informações necessárias para exibir anúncios e administrar recompensas.", updated: "Atualizada: 4 de dezembro de 2026", language: "Selecione o idioma de leitura." },
+        en: { title: "Privacy policy", lede: "How ORBIA: Sort Puzzle processes account data, game progress and the information needed to show ads and manage rewards.", updated: "Last updated: 4 December 2026", language: "Select your reading language." }
+      };
+      function setLanguage(lang) {
+        if (!sections[lang]) return;
+        Object.entries(sections).forEach(([key, section]) => { section.hidden = key !== lang; });
+        buttons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.lang === lang)));
+        document.documentElement.lang = lang;
+        document.getElementById("page-title").textContent = labels[lang].title;
+        document.getElementById("page-lede").textContent = labels[lang].lede;
+        document.getElementById("updated-label").textContent = labels[lang].updated;
+        document.getElementById("language-label").textContent = labels[lang].language;
+      }
+      buttons.forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.lang)));
+    })();
+  </script>
+</body>
+</html>
